@@ -81,6 +81,22 @@
       "source": "/assets/senpai/latimo.webp",
       "destination": "/assets/senpai/goi-do.webp",
       "statusCode": 301
+    },
+    {
+      "source": "/san-pham/vcr-24-humix-plus-phan-huu-co-camp-nou-50org-1kg.html",
+      "destination": "/humix-india",
+      "permanent": true
+    },
+    {
+      "source": "/humix-india/",
+      "destination": "/humix-india",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/humix-india",
+      "destination": "/san-pham/vcr-24-humix-plus-phan-huu-co-camp-nou-50org-1kg.html"
     }
   ]
 }
