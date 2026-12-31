@@ -93,12 +93,12 @@
       "permanent": true
     },
     {
-      "source": "/goibio",
+      "source": "/goi-bio",
       "destination": "/san-pham/vcr-1-bio-ra-re-ha-phen-no-bui-50g.html",
       "permanent": false
     },
     {
-      "source": "/cungcay",
+      "source": "/cung-cay-chong-sap",
       "destination": "/san-pham/vcr-2-cung-cay-chong-sap-500ml.html",
       "permanent": false
     },
@@ -108,37 +108,37 @@
       "permanent": false
     },
     {
-      "source": "/sieu36",
+      "source": "/sieu-3-6",
       "destination": "/san-pham/vcr-4-sieu-3-6.html",
       "permanent": false
     },
     {
-      "source": "/bloom",
+      "source": "/bloom-power",
       "destination": "/san-pham/vcr-5-bloom-power.html",
       "permanent": false
     },
     {
-      "source": "/comcat",
+      "source": "/comcat-nuoc",
       "destination": "/san-pham/vcr-6-comcat-nuoc-500cc.html",
       "permanent": false
     },
     {
-      "source": "/x3",
+      "source": "/x3-vochiron",
       "destination": "/san-pham/vcr-7-x3-vochiron-dao-on-3-hoat-chat.html",
       "permanent": false
     },
     {
-      "source": "/daoon",
+      "source": "/dao-on-an-nong",
       "destination": "/san-pham/vcr-8-dao-on-an-nong-nuoc.html",
       "permanent": false
     },
     {
-      "source": "/biocat",
+      "source": "/super-biocat",
       "destination": "/san-pham/vcr-9-super-biocat-usa.html",
       "permanent": false
     },
     {
-      "source": "/katy",
+      "source": "/katy-usa",
       "destination": "/san-pham/vcr-10-katy-usa-3-hoat-chat.html",
       "permanent": false
     },
@@ -148,27 +148,27 @@
       "permanent": false
     },
     {
-      "source": "/bimusa",
+      "source": "/bim-usa",
       "destination": "/san-pham/vcr-12-bim-usa.html",
       "permanent": false
     },
     {
-      "source": "/thany",
+      "source": "/than-y-pirastar",
       "destination": "/san-pham/vcr-13-than-y-pirastar.html",
       "permanent": false
     },
     {
-      "source": "/dietmam",
+      "source": "/diet-mam-my",
       "destination": "/san-pham/vcr-14-diet-mam-my-tieu-mam.html",
       "permanent": false
     },
     {
-      "source": "/khuanmy",
+      "source": "/khuan-my-bio-usa",
       "destination": "/san-pham/vcr-15-khuan-my-bio-usa-250wp.html",
       "permanent": false
     },
     {
-      "source": "/ginseng",
+      "source": "/ginseng-nyro",
       "destination": "/san-pham/vcr-16-ginseng-nyro-0-01sl.html",
       "permanent": false
     },
@@ -178,7 +178,7 @@
       "permanent": false
     },
     {
-      "source": "/soixam",
+      "source": "/soi-xam",
       "destination": "/san-pham/vcr-18-soi-xam-100g-soi-do-ban-moi.html",
       "permanent": false
     },
@@ -188,7 +188,7 @@
       "permanent": false
     },
     {
-      "source": "/padan",
+      "source": "/padan-ledan",
       "destination": "/san-pham/vcr-20-padan-ledan-usa.html",
       "permanent": false
     },
@@ -198,17 +198,17 @@
       "permanent": false
     },
     {
-      "source": "/sihu",
+      "source": "/sihu-new",
       "destination": "/san-pham/vcr-22-humic-thay-dap-sihu-new-do-1kg.html",
       "permanent": false
     },
     {
-      "source": "/10ty",
+      "source": "/10-ty-vi-sinh",
       "destination": "/san-pham/vcr-23-10-ty-vi-sinh-phan-huy-rom-ra-cai-tao-dat.html",
       "permanent": false
     },
     {
-      "source": "/humix",
+      "source": "/humix-plus",
       "destination": "/humix-india",
       "permanent": false
     },
@@ -218,22 +218,22 @@
       "permanent": false
     },
     {
-      "source": "/sieukhuan",
+      "source": "/sieu-khuan-usa",
       "destination": "/san-pham/eha-2-sieu-khuan-usa-240cc.html",
       "permanent": false
     },
     {
-      "source": "/heppytop",
+      "source": "/heppy-top",
       "destination": "/san-pham/eha-3-help-chau-au-heppy-top-400.html",
       "permanent": false
     },
     {
-      "source": "/sieurare",
+      "source": "/sieu-ra-re",
       "destination": "/san-pham/eha-4-sieu-ra-re-no-bui-cung-cay-xanh-la-1l.html",
       "permanent": false
     },
     {
-      "source": "/antracol",
+      "source": "/antracol-nuoc",
       "destination": "/san-pham/eha-5-antracol-nuoc-1l.html",
       "permanent": false
     },
@@ -243,12 +243,12 @@
       "permanent": false
     },
     {
-      "source": "/tilsuper",
+      "source": "/til-super",
       "destination": "/san-pham/eha-7-til-super-240ml.html",
       "permanent": false
     },
     {
-      "source": "/khuannhat",
+      "source": "/khuan-nhat",
       "destination": "/san-pham/eha-8-khuan-nhat-3-hoat-chat.html",
       "permanent": false
     },
@@ -263,22 +263,22 @@
       "permanent": false
     },
     {
-      "source": "/bimnhat",
+      "source": "/bim-nhat",
       "destination": "/san-pham/eha-11-bim-nhat.html",
       "permanent": false
     },
     {
-      "source": "/bionuoc",
+      "source": "/bio-nuoc-organic",
       "destination": "/san-pham/eha-12-bio-nuoc-organic-500ml.html",
       "permanent": false
     },
     {
-      "source": "/dietsach",
+      "source": "/diet-sach",
       "destination": "/san-pham/eha-13-diet-sach.html",
       "permanent": false
     },
     {
-      "source": "/khuannhatnuoc",
+      "source": "/khuan-nhat-nuoc",
       "destination": "/san-pham/eha-14-khuan-nhat-nuoc-sakimori.html",
       "permanent": false
     },
@@ -288,38 +288,43 @@
       "permanent": false
     },
     {
-      "source": "/bimsua",
+      "source": "/bim-sua-nuoc",
       "destination": "/san-pham/eha-16-bim-sua-nuoc.html",
       "permanent": false
     },
     {
-      "source": "/ure",
+      "source": "/phan-ure",
       "destination": "/san-pham/pb-1-phan-ure.html",
       "permanent": false
     },
     {
-      "source": "/dap",
+      "source": "/phan-dap",
       "destination": "/san-pham/pb-2-phan-dap.html",
       "permanent": false
     },
     {
-      "source": "/kali",
+      "source": "/phan-kali",
       "destination": "/san-pham/pb-3-phan-kali.html",
       "permanent": false
     },
     {
-      "source": "/npk",
+      "source": "/phan-npk",
       "destination": "/san-pham/pb-4-phan-npk.html",
       "permanent": false
     },
     {
-      "source": "/om18",
+      "source": "/lua-giong-om18",
       "destination": "/san-pham/lg-1-lua-giong-om18-tan-thinh.html",
       "permanent": false
     },
     {
-      "source": "/nep",
+      "source": "/nep-ir4625",
       "destination": "/san-pham/lg-2-nep-ir4625.html",
+      "permanent": false
+    },
+    {
+      "source": "/bac-thay-68",
+      "destination": "/san-pham/bac-thay-68-bo-doi-tru-benh-lua.html",
       "permanent": false
     }
   ],
