@@ -91,6 +91,236 @@
       "source": "/humix-india/",
       "destination": "/humix-india",
       "permanent": true
+    },
+    {
+      "source": "/goibio",
+      "destination": "/san-pham/vcr-1-bio-ra-re-ha-phen-no-bui-50g.html",
+      "permanent": false
+    },
+    {
+      "source": "/cungcay",
+      "destination": "/san-pham/vcr-2-cung-cay-chong-sap-500ml.html",
+      "permanent": false
+    },
+    {
+      "source": "/ichibio",
+      "destination": "/san-pham/vcr-3-ichibio.html",
+      "permanent": false
+    },
+    {
+      "source": "/sieu36",
+      "destination": "/san-pham/vcr-4-sieu-3-6.html",
+      "permanent": false
+    },
+    {
+      "source": "/bloom",
+      "destination": "/san-pham/vcr-5-bloom-power.html",
+      "permanent": false
+    },
+    {
+      "source": "/comcat",
+      "destination": "/san-pham/vcr-6-comcat-nuoc-500cc.html",
+      "permanent": false
+    },
+    {
+      "source": "/x3",
+      "destination": "/san-pham/vcr-7-x3-vochiron-dao-on-3-hoat-chat.html",
+      "permanent": false
+    },
+    {
+      "source": "/daoon",
+      "destination": "/san-pham/vcr-8-dao-on-an-nong-nuoc.html",
+      "permanent": false
+    },
+    {
+      "source": "/biocat",
+      "destination": "/san-pham/vcr-9-super-biocat-usa.html",
+      "permanent": false
+    },
+    {
+      "source": "/katy",
+      "destination": "/san-pham/vcr-10-katy-usa-3-hoat-chat.html",
+      "permanent": false
+    },
+    {
+      "source": "/rimin",
+      "destination": "/san-pham/vcr-11-rimin-ridomil.html",
+      "permanent": false
+    },
+    {
+      "source": "/bimusa",
+      "destination": "/san-pham/vcr-12-bim-usa.html",
+      "permanent": false
+    },
+    {
+      "source": "/thany",
+      "destination": "/san-pham/vcr-13-than-y-pirastar.html",
+      "permanent": false
+    },
+    {
+      "source": "/dietmam",
+      "destination": "/san-pham/vcr-14-diet-mam-my-tieu-mam.html",
+      "permanent": false
+    },
+    {
+      "source": "/khuanmy",
+      "destination": "/san-pham/vcr-15-khuan-my-bio-usa-250wp.html",
+      "permanent": false
+    },
+    {
+      "source": "/ginseng",
+      "destination": "/san-pham/vcr-16-ginseng-nyro-0-01sl.html",
+      "permanent": false
+    },
+    {
+      "source": "/antibac",
+      "destination": "/san-pham/vcr-17-antibac-100g.html",
+      "permanent": false
+    },
+    {
+      "source": "/soixam",
+      "destination": "/san-pham/vcr-18-soi-xam-100g-soi-do-ban-moi.html",
+      "permanent": false
+    },
+    {
+      "source": "/nativax",
+      "destination": "/san-pham/vcr-19-nativax-90g.html",
+      "permanent": false
+    },
+    {
+      "source": "/padan",
+      "destination": "/san-pham/vcr-20-padan-ledan-usa.html",
+      "permanent": false
+    },
+    {
+      "source": "/hydrophos",
+      "destination": "/san-pham/vcr-21-hydrophos-1l.html",
+      "permanent": false
+    },
+    {
+      "source": "/sihu",
+      "destination": "/san-pham/vcr-22-humic-thay-dap-sihu-new-do-1kg.html",
+      "permanent": false
+    },
+    {
+      "source": "/10ty",
+      "destination": "/san-pham/vcr-23-10-ty-vi-sinh-phan-huy-rom-ra-cai-tao-dat.html",
+      "permanent": false
+    },
+    {
+      "source": "/humix",
+      "destination": "/humix-india",
+      "permanent": false
+    },
+    {
+      "source": "/eurofit",
+      "destination": "/san-pham/eha-1-eurofit-chau-au.html",
+      "permanent": false
+    },
+    {
+      "source": "/sieukhuan",
+      "destination": "/san-pham/eha-2-sieu-khuan-usa-240cc.html",
+      "permanent": false
+    },
+    {
+      "source": "/heppytop",
+      "destination": "/san-pham/eha-3-help-chau-au-heppy-top-400.html",
+      "permanent": false
+    },
+    {
+      "source": "/sieurare",
+      "destination": "/san-pham/eha-4-sieu-ra-re-no-bui-cung-cay-xanh-la-1l.html",
+      "permanent": false
+    },
+    {
+      "source": "/antracol",
+      "destination": "/san-pham/eha-5-antracol-nuoc-1l.html",
+      "permanent": false
+    },
+    {
+      "source": "/topvil",
+      "destination": "/san-pham/eha-6-topvil-50sc-nano.html",
+      "permanent": false
+    },
+    {
+      "source": "/tilsuper",
+      "destination": "/san-pham/eha-7-til-super-240ml.html",
+      "permanent": false
+    },
+    {
+      "source": "/khuannhat",
+      "destination": "/san-pham/eha-8-khuan-nhat-3-hoat-chat.html",
+      "permanent": false
+    },
+    {
+      "source": "/fusione",
+      "destination": "/san-pham/eha-9-fusione-nhat.html",
+      "permanent": false
+    },
+    {
+      "source": "/f21",
+      "destination": "/san-pham/eha-10-f21-xong-hoi-ban-moi-f18.html",
+      "permanent": false
+    },
+    {
+      "source": "/bimnhat",
+      "destination": "/san-pham/eha-11-bim-nhat.html",
+      "permanent": false
+    },
+    {
+      "source": "/bionuoc",
+      "destination": "/san-pham/eha-12-bio-nuoc-organic-500ml.html",
+      "permanent": false
+    },
+    {
+      "source": "/dietsach",
+      "destination": "/san-pham/eha-13-diet-sach.html",
+      "permanent": false
+    },
+    {
+      "source": "/khuannhatnuoc",
+      "destination": "/san-pham/eha-14-khuan-nhat-nuoc-sakimori.html",
+      "permanent": false
+    },
+    {
+      "source": "/katana",
+      "destination": "/san-pham/eha-15-katana-kiem-nhat-480cc.html",
+      "permanent": false
+    },
+    {
+      "source": "/bimsua",
+      "destination": "/san-pham/eha-16-bim-sua-nuoc.html",
+      "permanent": false
+    },
+    {
+      "source": "/ure",
+      "destination": "/san-pham/pb-1-phan-ure.html",
+      "permanent": false
+    },
+    {
+      "source": "/dap",
+      "destination": "/san-pham/pb-2-phan-dap.html",
+      "permanent": false
+    },
+    {
+      "source": "/kali",
+      "destination": "/san-pham/pb-3-phan-kali.html",
+      "permanent": false
+    },
+    {
+      "source": "/npk",
+      "destination": "/san-pham/pb-4-phan-npk.html",
+      "permanent": false
+    },
+    {
+      "source": "/om18",
+      "destination": "/san-pham/lg-1-lua-giong-om18-tan-thinh.html",
+      "permanent": false
+    },
+    {
+      "source": "/nep",
+      "destination": "/san-pham/lg-2-nep-ir4625.html",
+      "permanent": false
     }
   ],
   "rewrites": [
